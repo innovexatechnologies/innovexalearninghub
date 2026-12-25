@@ -1,0 +1,4 @@
+-- DEPRECATED: Do not run this legacy custom-password schema for the current app.
+-- Run database/schema.sql in the Supabase SQL Editor instead.
+-- This old migration may already have created public.users in an existing project.
+-- The current app uses Supabase Auth (auth.users) plus public.profiles.
